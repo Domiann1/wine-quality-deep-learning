@@ -228,3 +228,9 @@ Vlastní MLP dosahuje konkurenceschopných výsledků a umožňuje podrobně ana
 Předtrénovaný TabPFN dosáhl nejnižší chyby, avšak jeho použití je spojeno s odlišnými výpočetními nároky.
 
 Projekt proto porovnává nejen kvalitu predikcí, ale také stabilitu, efektivitu a omezení obou přístupů.
+
+## Prezentace projektu
+
+Závěrečná prezentace semestrálního projektu
+je dostupná v souboru
+[Predikce_kvality_vina.pptx](Predikce_kvality_vina.pptx).
